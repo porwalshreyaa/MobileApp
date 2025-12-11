@@ -1,7 +1,7 @@
 import { StyleSheet, Text, TextInput, View, Button } from 'react-native'
 import React, { useState } from 'react'
 
-const settings = () => {
+const profile = () => {
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const [username, setUserName] = useState('');
     // eslint-disable-next-line react-hooks/rules-of-hooks
@@ -33,7 +33,7 @@ const settings = () => {
   )
 }
 
-export default settings
+export default profile
 
 const styles = StyleSheet.create({
     container:{
